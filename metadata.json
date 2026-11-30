@@ -1,0 +1,6 @@
+{
+  "name": "Urban Air",
+  "description": "AI-powered Urban Air Quality Assistant for families with live AQI tracking, personalized Gemini guidance, indoor air tips, daily action plans, and smart commute insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

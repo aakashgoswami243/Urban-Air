@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Urban Air</string>
+    <string name="app_subtitle">Urban Air Quality Assistant</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_air_quality">Air Quality</string>
+    <string name="nav_ai_assistant">AI Assistant</string>
+    <string name="nav_daily_plan">Daily Plan</string>
+    <string name="nav_family">Family</string>
+    <string name="nav_insights">Insights</string>
+
+    <string name="badge_live_data">LIVE DATA</string>
+    <string name="badge_demo_data">DEMO DATA</string>
+    <string name="badge_unavailable_data">UNAVAILABLE DATA</string>
+
+    <string name="cd_refresh_aqi">Refresh air quality data</string>
+    <string name="cd_search_city">Search city location</string>
+    <string name="cd_detect_location">Detect current city</string>
+    <string name="cd_send_message">Send message to AI assistant</string>
+    <string name="cd_clear_chat">Start new AI conversation</string>
+    <string name="cd_onboarding_hero">Sunlit eco-friendly city with clean air currents</string>
+    <string name="cd_add_member">Add family member</string>
+    <string name="cd_remove_member">Remove family member</string>
+    <string name="cd_log_commute">Log commute choice</string>
+
+    <string name="privacy_notice_short">Stored locally on your device. No medical diagnosis required. You can clear all data anytime.</string>
+    <string name="ai_disclaimer_short">Informational air quality guidance only — not medical advice or diagnosis. Always follow official local health advisories.</string>
+    <string name="notification_channel_name">Air Quality Alerts</string>
+    <string name="notification_channel_desc">Local alerts when air quality crosses your chosen threshold or for daily air checks.</string>
+</resources>
